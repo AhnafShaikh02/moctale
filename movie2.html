@@ -1,0 +1,175 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Fast & Furious 9</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
+  <link rel="stylesheet" href="innerpage.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<nav class="navbar navbar-expand-lg navbar-dark navbar-custom px-3">
+  <a class="navbar-brand fw-bold me-4" href="#">MOCTA<span style="color:#ff4da6">LE</span></a>
+  <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarContent">
+    <span class="navbar-toggler-icon"></span>
+  </button>
+  <div class="collapse navbar-collapse" id="navbarContent">
+    <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+      <li class="nav-item">
+        <a class="nav-link active" href="index.html">Explore</a>
+      </li>
+    </ul>
+    <form class="d-flex ms-auto">
+      <input class="form-control me-2" type="search" placeholder="Search" aria-label="Search">
+      <button class="btn btn-outline-light" type="submit">Search</button>
+    </form>
+  </div>
+</nav>
+
+<!-- Hero -->
+<div class="container">
+  <div class="hero">
+    <video controls autoplay muted loop>
+      <source src="assests/bg.mp4" type="video/mp4" />
+    </video>
+    <div class="overlay"></div>
+  </div>
+</div>
+
+<!-- Content Row -->
+<div class="content-row">
+  <div class="left">
+    <div class="top-row">
+      <div class="poster" id="poster">
+        <img src="assests/f9.jfif" alt="Fast & Furious 9 Poster" />
+      </div>
+      <div class="info">
+        <div class="title">Fast & Furious 9</div>
+        <div class="meta">2021 • American • Action, Adventure, Thriller</div>
+        <div class="btn-row">
+          <a href="https://www.fandango.com/fast-furious-9-2021-232417/movie-overview" class="btn btn-primary" target="_blank">View Details</a>
+          <button class="btn btn-secondary">Add to Wishlist</button>
+        </div>
+      </div>
+    </div>
+
+<!-- Content Row with Sidebar -->
+<div class="content-row" style="display:flex; gap:24px; align-items:flex-start;">
+
+  <!-- Left Column: Main Content -->
+  <div class="left" style="flex:1; display:flex; flex-direction:column; gap:24px;">
+
+    <!-- Overview -->
+    <div class="section">
+      <h3>Overview</h3>
+      <p class="overview">
+        “Fast & Furious 9” (F9) is the ninth installment in the Fast & Furious franchise, directed by <b>Justin Lin</b>.<br>
+        The film follows <b>Dominic Toretto</b> and his crew as they face his estranged brother <b>Jakob</b>, who has teamed up with a dangerous mastermind.<br>
+        Packed with high-octane car chases, thrilling action sequences, and family-centered drama, F9 continues the franchise’s signature mix of adrenaline and emotional stakes.<br>
+        Known for over-the-top stunts and globe-trotting adventure, it’s a must-watch for action fans.
+      </p>
+    </div>
+
+    <!-- Genres -->
+    <div class="section">
+      <h3>Genres</h3>
+      <div class="tags">
+        <span class="tag">Action</span>
+        <span class="tag">Adventure</span>
+        <span class="tag">Thriller</span>
+        <span class="tag">Movie</span>
+      </div>
+    </div>
+
+    <!-- Main Characters -->
+    <div class="section">
+      <h3>Main Characters</h3>
+      <div class="cast-list">
+        <div class="cast-item">
+          <img src="actor/actor148.jpg" alt="Dominic Toretto" />
+          <div class="cast-name">Vin Diesel (Dominic Toretto)</div>
+        </div>
+        <div class="cast-item">
+          <img src="actor/actor149.jpg" alt="Letty Ortiz" />
+          <div class="cast-name">Michelle Rodriguez (Letty Ortiz)</div>
+        </div>
+        <div class="cast-item">
+          <img src="actor/actor150.jpg" alt="Jakob Toretto" />
+          <div class="cast-name">John Cena (Jakob Toretto)</div>
+        </div>
+        <div class="cast-item">
+          <img src="actor/actor151.jpg" alt="Roman Pearce" />
+          <div class="cast-name">Tyrese Gibson (Roman Pearce)</div>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- Right Column: Sidebar / Vibe Meter -->
+  <div class="sidebar" style="width:260px; flex-shrink:0;">
+    <div class="card">
+      <h3 class="vibe-title">Vibe Meter</h3>
+      <div class="donut"></div>
+      <div class="legend">
+        <div class="row"><span class="swatch" style="background:#ff595e;"></span> 50% Action</div>
+        <div class="row"><span class="swatch" style="background:#8ac926;"></span> 20% Adventure</div>
+        <div class="row"><span class="swatch" style="background:#1982c4;"></span> 20% Thriller</div>
+        <div class="row"><span class="swatch" style="background:#ffca3a;"></span> 10% Movie</div>
+      </div>
+      <div class="small-muted">Based on audience moods</div>
+    </div>
+  </div>
+
+</div>
+
+<!-- Audience Meter -->
+<div class="section moctale-meter">
+  <h2 class="meter-title">Audience Interaction Meter</h2>
+  <div class="progress-bar" role="progressbar">
+    <div class="segment go" style="width: 75%;"></div>
+    <div class="segment timepass" style="width: 15%;"></div>
+    <div class="segment skip" style="width: 5%;"></div>
+    <div class="segment perfect" style="width: 5%;"></div>
+  </div>
+  <div class="percentage-label">80%</div>
+  <div class="votes-label">Based on 200K+ votes</div>
+  <div class="meter-legend">
+    <div class="legend-item"><span class="legend-dot dot-go"></span> Go (75%)</div>
+    <div class="legend-item"><span class="legend-dot dot-timepass"></span> Timepass (15%)</div>
+    <div class="legend-item"><span class="legend-dot dot-skip"></span> Skip (5%)</div>
+    <div class="legend-item"><span class="legend-dot dot-perfect"></span> Perfect (5%)</div>
+  </div>
+</div>
+
+
+<!-- Review Form -->
+<form id="review-form" class="review-form">
+  <input type="text" id="name" placeholder="Enter your name" required>
+  <textarea id="review" placeholder="Write your review..." required></textarea>
+  <input type="number" id="stars" placeholder="Stars (0-5)" min="0" max="5">
+  <button type="submit">Post Review</button>
+</form>
+
+<div id="posted-reviews"></div>
+
+
+
+<!-- Poster Modal -->
+<div class="modal" id="posterModal">
+  <img src="" alt="Poster">
+</div>
+
+<!-- Floating Back Button -->
+<button id="backBtn" class="btn btn-outline-light floating-back-btn" title="Go Back" 
+        style="position:fixed; bottom:20px; right:20px; z-index:999; border-radius:50%; width:48px; height:48px; display:flex; align-items:center; justify-content:center; font-size:20px; box-shadow:0 4px 8px rgba(0,0,0,0.4); cursor:pointer;">
+  ←
+</button>
+
+<script src="innerpage.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
